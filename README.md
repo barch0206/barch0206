@@ -1,6 +1,5 @@
 ## Hello! I'm Sankalp :)
-Software developer who loves building clean, purposeful products — with strong backend design. 
-You will find some of my pesonal projects here.
+I'm a Software developer. That's about it. You will find some of my pesonal projects here.
 
 ## Reach me at
 Email: sankalph1234@gmail.com <br/> 
