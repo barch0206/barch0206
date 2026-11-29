@@ -1,5 +1,5 @@
-## Hello! I'm Sankalp :)
-I'm a Software developer! I write code.
+## Hello!
+I like write code. 
 
 ## Reach me at
 Email: sankalph1234@gmail.com <br/> 
